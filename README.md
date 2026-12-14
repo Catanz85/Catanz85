@@ -1,4 +1,7 @@
 
+![Matthew Catania - Catanz Technologies](profile-banner.png)
+
+
 # Matthew Catania
 
 ### Founder & AI-Assisted Software Developer | Catanz Technologies
