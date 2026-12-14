@@ -437,7 +437,7 @@ Open to remote and hybrid professional opportunities.
 
 ## Catanz Technologies
 
-**Applied AI · Software Engineering · Intelligent Systems**
+**Built to Perform. Engineered with Purpose.**
 
 Developing intelligent software solutions that combine applied artificial intelligence, requirements-driven software engineering and real-world industry expertise to solve complex operational challenges.
 
